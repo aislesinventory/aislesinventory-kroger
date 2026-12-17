@@ -1,0 +1,40 @@
+{
+  "name": "aisles-kroger",
+  "version": "1.0.5",
+  "description": "Aisles Kroger Stock CLI and JavaScript client: which Kroger-family stores have an everyday item in stock, with price, from aislesinventory-kroger.com. Read-only, no key.",
+  "homepage": "https://aislesinventory-kroger.com/developers",
+  "license": "MIT",
+  "author": "Aisles Kroger Stock (https://aislesinventory-kroger.com)",
+  "keywords": [
+    "aisles-kroger",
+    "aisles",
+    "aisles-inventory",
+    "cli",
+    "sdk",
+    "in-stock",
+    "shopping"
+  ],
+  "type": "commonjs",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "bin": {
+    "aisles-kroger": "bin/aisles.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "bugs": {
+    "url": "https://github.com/aislesinventory/aislesinventory-kroger/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aislesinventory/aislesinventory-kroger.git"
+  }
+}

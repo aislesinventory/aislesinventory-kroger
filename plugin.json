@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aisles-kroger",
+  "version": "1.0.5",
+  "description": "Aisles Kroger Stock: which Kroger-family stores have an everyday item in stock, with price, through the site's MCP server (https://aislesinventory-kroger.com/mcp) and the aisles-kroger CLI. Read-only, no key.",
+  "author": {
+    "name": "Aisles Inc.",
+    "url": "https://aislesinventory-kroger.com"
+  },
+  "homepage": "https://aislesinventory-kroger.com/developers",
+  "repository": "https://github.com/aislesinventory/aislesinventory-kroger",
+  "license": "MIT",
+  "keywords": [
+    "aisles-kroger",
+    "aisles",
+    "in-stock",
+    "shopping",
+    "mcp"
+  ]
+}
